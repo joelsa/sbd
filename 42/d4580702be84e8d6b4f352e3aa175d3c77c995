@@ -1,0 +1,21 @@
+crates/sbd-gen/src/ariel.rs
+  s_8c205e39a6a7b1::t_57944b32f212a9 471-472
+  s_8c205e39a6a7b1::t_2bd6d2a26238c0 464
+  s_8c205e39a6a7b1::t_b50799831462ec 685-686
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "42d4580702be84e8d6b4f352e3aa175d3c77c995",
+  "prompts": {},
+  "sessions": {
+    "s_8c205e39a6a7b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d000ea89-873a-40e3-8974-74cb296f1c88",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Joël Schulz-Andres <joel@systemscape.de>"
+    }
+  }
+}
