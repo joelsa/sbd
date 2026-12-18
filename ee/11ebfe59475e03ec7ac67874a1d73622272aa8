@@ -1,0 +1,35 @@
+crates/sbd-gen/src/ariel.rs
+  s_8f2345e04e2495::t_43d59fc9b0a3d6 558,789,791,802,804-811,853-859,861,888,890,894-895,917-924,926-961,964-967
+  s_8c205e39a6a7b1::t_440da6471bb42e 35,812-852,860,862-881,896
+  s_8f2345e04e2495::t_4e63535ba76a92 28,251,540,652
+  s_8c205e39a6a7b1::t_9e27272a67daa3 257-258,261,311,386,418,475,522,536,538-539,542,544-545,549-552,554-557,790
+  s_8f2345e04e2495::t_b7030159a16f82 29-34,252,259-260,332-335,339-341,343,537,541,543,547-548,553,648-649,654
+  s_8f2345e04e2495::t_2a216dd0db87b4 342,546
+  s_8f2345e04e2495::t_821f863b94e150 803,889,916,925
+  s_8f2345e04e2495::t_f6b7958503546c 792-801,891-893,901-911
+  s_8c205e39a6a7b1::t_4ab4835afe37b9 650-651,653,882-887,897-900,912-915,962
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ee11ebfe59475e03ec7ac67874a1d73622272aa8",
+  "prompts": {},
+  "sessions": {
+    "s_8c205e39a6a7b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d000ea89-873a-40e3-8974-74cb296f1c88",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Joël Schulz-Andres <joel@systemscape.de>"
+    },
+    "s_8f2345e04e2495": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a289cb-f707-7b62-b37f-ca93d16642e5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Joël Schulz-Andres <joel@systemscape.de>"
+    }
+  }
+}
